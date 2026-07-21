@@ -1,0 +1,104 @@
+# עגלה מלאה — Generative Engine Optimization Map
+
+> תכין לי אתר
+
+---
+
+## Pages
+
+### בית
+https://-08671d47.zappy5.app
+גלו את עגלה מלאה, פלטפורמת הקניות האונליין הידידותית לסביבה שתשנה את הדרך שבה אתם צורכים. חסכו, תמכו בירוק, והתחילו למלא את העגלה עוד היום!
+
+### איך זה עובד
+https://-08671d47.zappy5.app/how-it-works
+רוצים לדעת איך להפוך כל קנייה לצעד סביבתי? עגלה מלאה מסבירה לכם את הדרך הקלה לקניות ירוקות, חסכוניות ומשפחתיות. הצטרפו למהפכה עכשיו!
+
+### אודות
+https://-08671d47.zappy5.app/about
+הכירו את האנשים מאחורי עגלה מלאה, מיזם קניות אונליין ירוקות למשפחות. אנחנו פה כדי למלא את עגלתכם בערכים, איכות ושמירה על הסביבה. בואו לשמוע עוד!
+
+### צור קשר
+https://-08671d47.zappy5.app/contact
+יש שאלות על קניות ירוקות או על עגלה מלאה? צרו קשר עכשיו ונחזור אליכם עם כל התשובות והטיפים למילוי עגלה חכמה וידידותית לסביבה. אנחנו מחכים!
+
+### Products
+https://-08671d47.zappy5.app/products
+המוצרים שלנו - עגלה מלאה
+
+### Cart
+https://-08671d47.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-08671d47.zappy5.app/checkout
+תשלום
+
+### Login
+https://-08671d47.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-08671d47.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-08671d47.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-08671d47.zappy5.app/product/:slug
+פרטי המוצר - עגלה מלאה
+
+### Category
+https://-08671d47.zappy5.app/category/:slug
+מוצרים - עגלה מלאה
+
+### תודה - עגלה מלאה
+https://-08671d47.zappy5.app/thank-you
+עגלה מלאה - תודה - עגלה מלאה
+
+## Legal & Policy
+
+### Privacy Policy
+https://-08671d47.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-08671d47.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-08671d47.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עגלה מלאה
+תכין לי אתר
+
+## Target Audience
+- משפחות עירוניות
+- קונים מודעים לסביבה
+- צעירים טכנולוגיים
+
+## Industry
+General
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-08671d47.zappy5.app/sitemap.xml
+- Robots: https://-08671d47.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-08671d47.zappy5.app/llms-full.txt
+- Products (JSON): https://-08671d47.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-08671d47.zappy5.app/product-feed.xml
