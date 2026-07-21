@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://-08671d47.zappy5.app
+https://example.com
 גלו את עגלה מלאה, פלטפורמת הקניות האונליין הידידותית לסביבה שתשנה את הדרך שבה אתם צורכים. חסכו, תמכו בירוק, והתחילו למלא את העגלה עוד היום!
 
 ### איך זה עובד
-https://-08671d47.zappy5.app/how-it-works
+https://example.com/how-it-works
 רוצים לדעת איך להפוך כל קנייה לצעד סביבתי? עגלה מלאה מסבירה לכם את הדרך הקלה לקניות ירוקות, חסכוניות ומשפחתיות. הצטרפו למהפכה עכשיו!
 
 ### אודות
-https://-08671d47.zappy5.app/about
+https://example.com/about
 הכירו את האנשים מאחורי עגלה מלאה, מיזם קניות אונליין ירוקות למשפחות. אנחנו פה כדי למלא את עגלתכם בערכים, איכות ושמירה על הסביבה. בואו לשמוע עוד!
 
 ### צור קשר
-https://-08671d47.zappy5.app/contact
+https://example.com/contact
 יש שאלות על קניות ירוקות או על עגלה מלאה? צרו קשר עכשיו ונחזור אליכם עם כל התשובות והטיפים למילוי עגלה חכמה וידידותית לסביבה. אנחנו מחכים!
 
 ### Products
-https://-08671d47.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - עגלה מלאה
 
 ### Cart
-https://-08671d47.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-08671d47.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-08671d47.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-08671d47.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-08671d47.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-08671d47.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - עגלה מלאה
 
 ### Category
-https://-08671d47.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - עגלה מלאה
 
 ### תודה - עגלה מלאה
-https://-08671d47.zappy5.app/thank-you
+https://example.com/thank-you
 עגלה מלאה - תודה - עגלה מלאה
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-08671d47.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-08671d47.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-08671d47.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -97,8 +97,8 @@ General
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-08671d47.zappy5.app/sitemap.xml
-- Robots: https://-08671d47.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-08671d47.zappy5.app/llms-full.txt
-- Products (JSON): https://-08671d47.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-08671d47.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

@@ -2,13 +2,13 @@
 
 תכין לי אתר
 
-Source: https://-08671d47.zappy5.app
+Source: https://example.com
 
 ---
 
 ## מלאו את העגלה בחכמה — עגלה מלאה
 
-URL: https://-08671d47.zappy5.app
+URL: https://example.com
 Description: גלו את עגלה מלאה, פלטפורמת הקניות האונליין הידידותית לסביבה שתשנה את הדרך שבה אתם צורכים. חסכו, תמכו בירוק, והתחילו למלא את העגלה עוד היום!
 
 מלאו את העגלה בחכמה — עגלה מלאה
@@ -441,7 +441,7 @@ Description: גלו את עגלה מלאה, פלטפורמת הקניות האו
 
 ## הסוד לעגלה ירוקה ומלאה — עגלה מלאה
 
-URL: https://-08671d47.zappy5.app/how-it-works
+URL: https://example.com/how-it-works
 Description: רוצים לדעת איך להפוך כל קנייה לצעד סביבתי? עגלה מלאה מסבירה לכם את הדרך הקלה לקניות ירוקות, חסכוניות ומשפחתיות. הצטרפו למהפכה עכשיו!
 
 הסוד לעגלה ירוקה ומלאה — עגלה מלאה
@@ -836,7 +836,7 @@ Description: רוצים לדעת איך להפוך כל קנייה לצעד סב
 
 ## החזון שמאחורי העגלה שלכם — עגלה מלאה
 
-URL: https://-08671d47.zappy5.app/about
+URL: https://example.com/about
 Description: הכירו את האנשים מאחורי עגלה מלאה, מיזם קניות אונליין ירוקות למשפחות. אנחנו פה כדי למלא את עגלתכם בערכים, איכות ושמירה על הסביבה. בואו לשמוע עוד!
 
 החזון שמאחורי העגלה שלכם — עגלה מלאה
@@ -1215,7 +1215,7 @@ Description: הכירו את האנשים מאחורי עגלה מלאה, מיז
 
 ## דברו איתנו, נמלא את הבקשה — עגלה מלאה
 
-URL: https://-08671d47.zappy5.app/contact
+URL: https://example.com/contact
 Description: יש שאלות על קניות ירוקות או על עגלה מלאה? צרו קשר עכשיו ונחזור אליכם עם כל התשובות והטיפים למילוי עגלה חכמה וידידותית לסביבה. אנחנו מחכים!
 
 דברו איתנו, נמלא את הבקשה — עגלה מלאה
@@ -1546,7 +1546,7 @@ Description: יש שאלות על קניות ירוקות או על עגלה מ�
 
 ## מוצרים
 
-URL: https://-08671d47.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - עגלה מלאה
 
 מוצרים - עגלה מלאה
@@ -1937,7 +1937,7 @@ Description: המוצרים שלנו - עגלה מלאה
 
 ## עגלת קניות
 
-URL: https://-08671d47.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - עגלה מלאה
@@ -2170,7 +2170,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-08671d47.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - עגלה מלאה
@@ -2589,7 +2589,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-08671d47.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - עגלה מלאה
@@ -2829,7 +2829,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-08671d47.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - עגלה מלאה
@@ -3224,7 +3224,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-08671d47.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - עגלה מלאה
@@ -3481,7 +3481,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-08671d47.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - עגלה מלאה
@@ -3767,7 +3767,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-08671d47.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - עגלה מלאה
 
 פרטי המוצר - עגלה מלאה
@@ -4002,7 +4002,7 @@ Description: פרטי המוצר - עגלה מלאה
 
 ## מוצרים
 
-URL: https://-08671d47.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - עגלה מלאה
 
 מוצרים - עגלה מלאה
@@ -4261,7 +4261,7 @@ Description: מוצרים - עגלה מלאה
 
 ## מדיניות פרטיות
 
-URL: https://-08671d47.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4522,7 +4522,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-08671d47.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4792,7 +4792,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-08671d47.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5081,7 +5081,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה - עגלה מלאה
 
-URL: https://-08671d47.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: עגלה מלאה - תודה - עגלה מלאה
 
 תודה - עגלה מלאה
